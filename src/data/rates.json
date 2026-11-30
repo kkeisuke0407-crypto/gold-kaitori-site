@@ -1,22 +1,22 @@
 {
   "ok": true,
   "source": "田中貴金属",
-  "updatedAt": "2026年11月27日 現在",
-  "fetchedAt": "2026-11-27T08:13:39.334Z",
-  "gold": 19956,
-  "goldDiff": -29,
-  "goldRetail": 20312,
-  "pt1000": 7098,
-  "ptDiff": 51,
+  "updatedAt": "2026年11月30日 現在",
+  "fetchedAt": "2026-11-30T07:59:44.325Z",
+  "gold": 20622,
+  "goldDiff": 666,
+  "goldRetail": 20979,
+  "pt1000": 7375,
+  "ptDiff": 277,
   "prevClose": {
-    "date": "2026-11-26",
-    "gold": 19985,
-    "pt1000": 7047
-  },
-  "last": {
     "date": "2026-11-27",
     "gold": 19956,
     "pt1000": 7098
+  },
+  "last": {
+    "date": "2026-11-30",
+    "gold": 20622,
+    "pt1000": 7375
   },
   "diffSource": "田中公式"
 }
